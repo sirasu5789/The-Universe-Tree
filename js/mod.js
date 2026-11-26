@@ -1,34 +1,35 @@
 let modInfo = {
-	name: "The Modding Tree",
-	id: "mymod",
-	author: "",
-	pointsName: "points",
-	discordName: "",
-	discordLink: "",
-	initialStartPoints: new ExpantaNum (10), // Used for hard resets and new players
-	
+	name: "The Universe Tree",
+	author: "sirasu5789",
+	pointsName: "particle",
+	modFiles: ["layers.js", "tree.js"],
+
+	discordName: "Sirasu's Modding Tree",
+	discordLink: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+	initialStartPoints: new Decimal (0), // Used for hard resets and new players
 	offlineLimit: 1,  // In hours
 }
 
 // Set your version in num and name
 let VERSION = {
-	num: "0.0",
-	name: "",
+	num: "-1.0α",
+	name: "Nothing yet",
 }
 
 let changelog = `<h1>Changelog:</h1><br>
-	<h3>v0.0</h3><br>
-		- Added things.<br>
-		- Added stuff.`
+	<h2>v-1.0α Nothing Yet</h2><br>
+		- Added games.<br>
+		- Added particle.<br>
+		- Please wait for add content.`
 
-let winText = `Congratulations! You have reached the end and beaten this game, but for now...`
+let winText = `Congratulations! You reach the end of game! but now...`
 
 // If you add new functions anywhere inside of a layer, and those functions have an effect when called, add them here.
 // (The ones here are examples, all official functions are already taken care of)
 var doNotCallTheseFunctionsEveryTick = ["blowUpEverything"]
 
 function getStartPoints(){
-    return new ExpantaNum(modInfo.initialStartPoints)
+    return new Decimal(modInfo.initialStartPoints)
 }
 
 // Determines if it should show points/sec
@@ -39,9 +40,9 @@ function canGenPoints(){
 // Calculate points/sec!
 function getPointGen() {
 	if(!canGenPoints())
-		return new ExpantaNum(0)
+		return new Decimal(0)
 
-	let gain = new ExpantaNum(1)
+	let gain = new Decimal(0.0001)
 	return gain
 }
 
@@ -55,12 +56,17 @@ var displayThings = [
 
 // Determines when the game "ends"
 function isEndgame() {
-	return false
+	return player.points.gte(new Decimal("42"))
 }
 
 
 
 // Less important things beyond this point!
+
+// Style for the background, can be a function
+var backgroundStyle = {
+
+}
 
 // You can change this if you have things that can be messed up by long tick lengths
 function maxTickLength() {
