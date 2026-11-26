@@ -12,12 +12,12 @@ let modInfo = {
 
 // Set your version in num and name
 let VERSION = {
-	num: "-1.0α",
+	num: "0.0α",
 	name: "Nothing yet",
 }
 
 let changelog = `<h1>Changelog:</h1><br>
-	<h2>v-1.0α Nothing Yet</h2><br>
+	<h2>v0.0α Nothing Yet</h2><br>
 		- Added games.<br>
 		- Added particle.<br>
 		- Please wait for add content.`
