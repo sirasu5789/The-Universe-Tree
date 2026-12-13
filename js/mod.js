@@ -12,14 +12,15 @@ let modInfo = {
 
 // Set your version in num and name
 let VERSION = {
-	num: "0.0α",
+	num: "0.0",
 	name: "Nothing yet",
 }
 
 let changelog = `<h1>Changelog:</h1><br>
-	<h2>v0.0α Nothing Yet</h2><br>
+	<h2>v0.0 The Infinite Canopy</h2><br>
 		- Added games.<br>
 		- Added particle.<br>
+		- Added atomic.<br>
 		- Please wait for add content.`
 
 let winText = `Congratulations! You reach the end of game! but now...`
@@ -43,8 +44,17 @@ function getPointGen() {
 		return new Decimal(0)
 
 	let gain = new Decimal(0.0001)
+	
+	if (hasUpgrade('a', 11)) gain = gain.times(2)
+	if (hasUpgrade('a', 12)) gain = gain.times(upgradeEffect('a', 12))
+	if (hasUpgrade('a', 13)) gain = gain.times(3)
+	if (hasMilestone('a', 0)) gain = gain.times(2)
+	if (hasUpgrade('a', 22)) gain = gain.times(upgradeEffect('a', 22))
+	if (hasUpgrade('a', 24)) gain = gain.pow(1.08)
+	
 	return gain
 }
+
 
 // You can add non-layer related variables that should to into "player" and be saved here, along with default values
 function addedPlayerData() { return {
@@ -76,4 +86,8 @@ function maxTickLength() {
 // Use this if you need to undo inflation from an older version. If the version is older than the version that fixed the issue,
 // you can cap their current resources with this.
 function fixOldSave(oldVersion){
+}
+
+function update(diff) {
+    updateBGM()
 }
