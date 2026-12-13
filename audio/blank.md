@@ -1,4 +1,0 @@
-YOU SEE THIS.
-ENTROPY IS FILLED.
-THE TREE REACHED END.
-...This is just a poem.
