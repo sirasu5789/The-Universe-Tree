@@ -17,7 +17,7 @@ let VERSION = {
 }
 
 let changelog = `<h1>Changelog:</h1><br>
-	<h2>particle</h2><br>
+	<h2>v0.0 particle</h2><br>
 		- Added games.<br>
 		- Added particle.<br>
 		- Added atomic.<br>
