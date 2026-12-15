@@ -5,7 +5,7 @@ let modInfo = {
 	modFiles: ["layers.js", "tree.js"],
 
 	discordName: "Sirasu's Modding Tree",
-	discordLink: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+	discordLink: "sorry, this server doesn't exist.",
 	initialStartPoints: new Decimal (0), // Used for hard resets and new players
 	offlineLimit: 1,  // In hours
 }
@@ -17,7 +17,7 @@ let VERSION = {
 }
 
 let changelog = `<h1>Changelog:</h1><br>
-	<h2>v0.0 The Infinite Canopy</h2><br>
+	<h2>particle</h2><br>
 		- Added games.<br>
 		- Added particle.<br>
 		- Added atomic.<br>
