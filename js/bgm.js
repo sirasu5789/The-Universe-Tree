@@ -1,7 +1,7 @@
 const bgmDatabase = {
-    title: { title: "Entropy", file: "audio/1.The_Infinite_Canopy.mp3", unlocked: () => true },
-    a:     { title: "Atomize", file: "audio/2.The_Core_Unfolding.mp3", unlocked: () => player.a.unlocked },
-    b:     { title: "you are hacker", file: "audio/3.The_Geometry_of_Creation.mp3", unlocked: () => player.b && player.b.unlocked },
+    title: { title: "The Infinite Canopy", file: "audio/1.The_Infinite_Canopy.mp3", unlocked: () => true },
+    a:     { title: "The Core Unfolding", file: "audio/2.The_Core_Unfolding.mp3", unlocked: () => player.a.unlocked },
+    b:     { title: "The Geometry of Creationr", file: "audio/3.The_Geometry_of_Creation.mp3", unlocked: () => player.b && player.b.unlocked },
 };
 
 let currentAudio = null;
